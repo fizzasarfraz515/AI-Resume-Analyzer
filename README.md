@@ -1,4 +1,4 @@
- AI Resume Analyzer
+ #AI Resume Analyzer
 A modern AI-powered Resume Analyzer web app built with Streamlit that extracts, analyzes, and evaluates resumes (PDF) and provides an ATS-style score with smart feedback and suggestions.
 
  Live Features
