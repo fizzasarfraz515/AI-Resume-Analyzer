@@ -1,0 +1,5 @@
+streamlit
+PyPDF2
+spacy
+#run this separately
+#python -m spacy download en_core_web_sm
